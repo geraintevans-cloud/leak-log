@@ -4,7 +4,7 @@ A personal, offline log of leak finds for a phone. Plain HTML, CSS and JavaScrip
 
 ## Put it online
 
-The site is the `app` folder. Vercel publishes it whenever `main` changes; `vercel.json` holds the settings and there is no build step. The site holds only the empty app; finds never leave the phone.
+The site is the `app` folder. It is live at https://leak-log.vercel.app. Until GitHub is connected inside Vercel, a push does not publish by itself: a new Vercel deployment has to be started, which copies `app` from `main`. The site holds only the empty app; finds never leave the phone.
 
 Keep the same address for good. Finds belong to the address the app was installed from, so moving it means a backup and restore.
 
